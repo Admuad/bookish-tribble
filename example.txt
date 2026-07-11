@@ -1,1 +1,2 @@
 This is an example text i'm testing with git
+done with the first commit, adding this line of text to make the second commit
