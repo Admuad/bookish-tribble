@@ -2,3 +2,4 @@ This is an example text i'm testing with git
 done with the first commit, adding this line of text to make the second commit
 third commit on the way
 commit on new branch
+making a change on the github web editor
